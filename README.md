@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/pravinsingh1109/Leetcode-Practice/tree/master/0002-add-two-numbers) |
 | [0066-plus-one](https://github.com/pravinsingh1109/Leetcode-Practice/tree/master/0066-plus-one) |
+| [0319-bulb-switcher](https://github.com/pravinsingh1109/Leetcode-Practice/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/pravinsingh1109/Leetcode-Practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/pravinsingh1109/Leetcode-Practice/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0486-predict-the-winner](https://github.com/pravinsingh1109/Leetcode-Practice/tree/master/0486-predict-the-winner) |
@@ -598,4 +599,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/pravinsingh1109/Leetcode-Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/pravinsingh1109/Leetcode-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
